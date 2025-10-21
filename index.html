@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Dashboard</title>
+    <script id="sap-ui-bootstrap"
+        src="https://ui5.sap.com/1.108.0/resources/sap-ui-core.js"
+        data-sap-ui-theme="sap_fiori_3"
+        data-sap-ui-bindingSyntax="complex"
+        data-sap-ui-libs="sap.m,sap.ui.layout,sap.viz,sap.ui.table"
+        data-sap-ui-preload="async"
+        data-sap-ui-resourceroots='{"sales.dashboard": "./webapp"}'
+        data-sap-ui-compatVersion="edge"
+        data-sap-ui-flexibilityServices='[ {"connector": "KeyUserConnector", "url": "/flexibility/keyuser"} ]'>
+    </script>
+    <script>
+        sap.ui.getCore().attachInit(function () {
+            new sap.ui.core.ComponentContainer({
+                name: "sales.dashboard",
+                settings: {
+                    id: "sales-dashboard"
+                }
+            }).placeAt("content");
+        });
+    </script>
+</head>
+<body class="sapUiBody" id="content">
+</body>
+</html>
